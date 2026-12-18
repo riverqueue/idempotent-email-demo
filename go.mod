@@ -1,17 +1,17 @@
 module github.com/riverqueue/idempotent-email-demo
 
-go 1.24.1
+go 1.25.0
 
 require (
 	github.com/go-playground/validator/v10 v10.25.0
 	github.com/google/uuid v1.6.0
-	github.com/jackc/pgx/v5 v5.7.4
+	github.com/jackc/pgx/v5 v5.9.2
 	github.com/riverqueue/river v0.20.1
 	github.com/riverqueue/river/riverdriver/riverpgxv5 v0.20.1
 	github.com/riverqueue/river/rivershared v0.20.1
 	github.com/riverqueue/river/rivertype v0.20.1
 	github.com/sethvargo/go-envconfig v1.1.1
-	github.com/stretchr/testify v1.10.0
+	github.com/stretchr/testify v1.11.1
 )
 
 require (
