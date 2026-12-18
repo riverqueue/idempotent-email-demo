@@ -44,7 +44,7 @@ jobs:
       - name: Set up database
         run: |
           psql -c "CREATE DATABASE river_test" postgres://postgres:postgres@localhost:5432
-          go run github.com/riverqueue/river/cmd/river@latest migrate-up --database-url "$TEST_DATABASE_URL"
+          GOTOOLCHAIN=auto go run github.com/riverqueue/river/cmd/river@latest migrate-up --database-url "$TEST_DATABASE_URL"
 
       - name: Test
         run: make test
